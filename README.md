@@ -3,12 +3,6 @@
   <img alt="Roaa Altunsi, software engineer and maker: Full-Stack, Agentic AI, Frontend. Jeddah, Saudi Arabia, open to Riyadh or remote." src="assets/banner-light.svg" width="100%">
 </picture>
 
-<p align="center">
-  <a href="https://roaa-altunsi.vercel.app"><b>Portfolio ↗&#xFE0E;</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://linkedin.com/in/roaa-altunsi"><b>LinkedIn ↗&#xFE0E;</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:roaaaltunsi@gmail.com"><b>Email ↗&#xFE0E;</b></a>
-</p>
-
 <br>
 
 I'm Roaa, a software engineer who turns complex problems into calm, capable digital products. I work across the whole stack: responsive frontends in React and Next.js, APIs and data models in TypeScript and PHP Laravel, cross-platform mobile apps in React Native, and agentic AI with LangGraph, tool calling and RAG. Along the way I design in Figma, test what I ship, and lead small teams through planning and delivery.
@@ -38,63 +32,6 @@ I'm Roaa, a software engineer who turns complex problems into calm, capable digi
 </picture>
 
 <br><br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/h-03-selected-work-dark.svg">
-  <img alt="03, a closer look: Selected work." src="assets/h-03-selected-work-light.svg" width="100%">
-</picture>
-
-<table>
-  <tr>
-    <td width="50%">
-      <a href="https://spiders.ai">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-spiders-ai-dark.svg">
-          <img alt="Spiders AI: an agentic SaaS platform that lets teams act through an AI assistant across 12 connected tools. Visit site." src="assets/card-spiders-ai-light.svg" width="100%">
-        </picture>
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://roaa-altunsi.vercel.app/#projects">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-spiders-hr-dark.svg">
-          <img alt="Spiders HR: an HR ERP system with dynamic role-based access control across company, branch, department, and self scopes. On portfolio." src="assets/card-spiders-hr-light.svg" width="100%">
-        </picture>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://play.google.com/store/apps/details?id=com.saiqalbir.driver">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-saiq-alber-dark.svg">
-          <img alt="Saiq Alber: a volunteer transport app that helps kidney patients get rides to hospital appointments. On Google Play." src="assets/card-saiq-alber-light.svg" width="100%">
-        </picture>
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://www.youtube.com/watch?v=HS7B1TZf9N8">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-moed-dark.svg">
-          <img alt="MOED: an AI interview simulation platform and graduation project, Dell competition finalist. Watch demo." src="assets/card-moed-light.svg" width="100%">
-        </picture>
-      </a>
-    </td>
-  </tr>
-</table>
-
-<details>
-  <summary><b>Awards</b></summary>
-  <br>
-
-  | | Award | Event |
-  |---|---|---|
-  | `2023` | 1st place | DTEDUHACK Hackathon, Prince Sultan University |
-  | `2024` | 5th place | Eduthon Hackathon, King Khalid University |
-  | `2024` | Finalist, top 10% | Dell Graduation Projects Competition (Middle East, Africa & Turkey) |
-</details>
-
-<br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">

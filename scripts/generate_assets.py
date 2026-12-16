@@ -116,12 +116,6 @@ def art(name, x, y, h, color, opacity=1.0, uid=""):
             f'opacity="{opacity}">{inner}</svg>'), w
 
 
-def icon_paths(name):
-    src = (HERE / "art" / "icons" / f"{name}.svg").read_text(encoding="utf-8")
-    return re.findall(r'<path d="([^"]+)"', src)
-
-
-ARROW = "↗"
 
 
 # --------------------------------------------------------------------------- banner
@@ -171,7 +165,6 @@ def banner(t, mode):
 HEADERS = [
     ("work-in-motion", "01", "THE PATH SO FAR", "Work in ", "motion.", "most-right"),
     ("capabilities", "02", "STILL BECOMING", "A connected set of ", "capabilities.", "skills"),
-    ("selected-work", "03", "A CLOSER LOOK", "Selected ", "work.", "card-art"),
 ]
 
 
@@ -242,53 +235,6 @@ def skills(t, mode):
     return svg_doc(w, h, label, base_css(t), "".join(out))
 
 
-# --------------------------------------------------------------------------- project cards
-PROJECTS = [
-    dict(slug="spiders-ai", num="01", status="LIVE", title="Spiders AI",
-         kicker="AGENT GRAPH AND ORGANIZATION CONTEXT",
-         desc=["An agentic SaaS platform that lets", "teams act through an AI assistant", "across 12 connected tools."],
-         tags="NEXT.JS · LANGGRAPH · CONVEX DB", action="VISIT SITE"),
-    dict(slug="spiders-hr", num="02", status="BACKEND LEAD", title="Spiders HR",
-         kicker="ROLE-BASED PEOPLE SYSTEM",
-         desc=["An HR ERP system with dynamic RBAC", "across company, branch, department,", "and self access scopes."],
-         tags="NEXT.JS · TYPESCRIPT · CONVEX DB", action="ON PORTFOLIO"),
-    dict(slug="saiq-alber", num="03", status="VOLUNTEER", title="Saiq Alber",
-         kicker="ROUTE, VEHICLE, AND CARE DESTINATION",
-         desc=["A volunteer transport app that helps", "kidney patients get rides to their", "hospital appointments."],
-         tags="REACT NATIVE · REDUX · FIREBASE", action="GOOGLE PLAY"),
-    dict(slug="moed", num="04", status="DELL FINALIST", title="MOED",
-         kicker="INTERVIEW DIALOGUE AND MODEL FEEDBACK",
-         desc=["An AI interview simulation platform", "and my graduation project. I built", "its three AI models."],
-         tags="PYTHON · NLP · TRANSFORMERS", action="WATCH DEMO"),
-]
-
-
-def card(t, mode, p):
-    w, h = 600, 310
-    paths = icon_paths(p["slug"])
-    strokes = "".join(
-        f'<path d="{d}" pathLength="1" class="draw" style="animation-delay:{.15 + i * .18:.2f}s"/>'
-        for i, d in enumerate(paths))
-    tx = 250
-    desc = "".join(f'<text x="{tx}" y="{176 + i * 25}" class="s" font-size="19.5" '
-                   f'fill-opacity=".86">{esc(line)}</text>' for i, line in enumerate(p["desc"]))
-    css = base_css(t) + f"""
-  .icon path {{ fill: none; stroke: {t["ink"]}; stroke-width: 3.4; stroke-linecap: round; stroke-linejoin: round; }}
-"""
-    body = f"""<rect x=".5" y=".5" width="{w - 1}" height="{h - 1}" rx="8" fill="{t["paper"]}" stroke="{t["line"]}"/>
-<line x1="222.5" y1="28" x2="222.5" y2="{h - 28}" class="hair"/>
-<g class="icon" transform="translate(14 78) scale(.65)">{strokes}</g>
-<text x="{tx}" y="48" class="m"><tspan style="fill:{t["ink"]}">{p["num"]}</tspan>  —  {esc(p["status"])}</text>
-<text x="{tx - 2}" y="110" class="s" font-size="44" letter-spacing="-.5">{esc(p["title"])}</text>
-<text x="{tx}" y="137" class="m" style="font-size:10.5px;letter-spacing:1.6px">{esc(p["kicker"])}</text>
-{desc}
-<text x="{tx}" y="{h - 26}" class="m" style="font-size:10.5px;letter-spacing:1.6px">{esc(p["tags"])}</text>
-<text x="{w - 28}" y="48" class="m" text-anchor="end" style="fill:{t["ink"]};font-size:11px">{esc(p["action"])} {ARROW}</text>
-<line x1="{w - 28 - (len(p["action"]) + 2) * 8.6:.0f}" y1="56.5" x2="{w - 28}" y2="56.5" stroke="{t["ink"]}" stroke-opacity=".5"/>"""
-    label = f'{p["title"]}: {" ".join(p["desc"])} {p["tags"].title()}. {p["action"].title()}.'
-    return svg_doc(w, h, label, css, body)
-
-
 # --------------------------------------------------------------------------- footer
 def footer(t, mode):
     w, h = 1200, 330
@@ -297,7 +243,7 @@ def footer(t, mode):
     body = f"""<line x1="0" y1=".5" x2="{w}" y2=".5" class="hair"/>
 <line x1="0" y1=".5" x2="64" y2=".5" stroke="{t["ink"]}" stroke-width="1.5"/>
 {laptop}
-<text x="300" y="70" class="m"><tspan style="fill:{t["ink"]}">04</tspan>  —  SAY HELLO</text>
+<text x="300" y="70" class="m"><tspan style="fill:{t["ink"]}">03</tspan>  —  SAY HELLO</text>
 <text x="297" y="150" class="s" font-size="62" letter-spacing="-1">Let’s make something</text>
 <text x="297" y="218" class="i" font-size="62" letter-spacing="-1">thoughtful.</text>
 <text x="300" y="270" class="m" style="fill:{t["ink"]}">OPEN TO FULL-STACK, FRONTEND &amp; AGENTIC AI ROLES</text>
@@ -320,8 +266,6 @@ for mode, t in THEMES.items():
     }
     for slug, num, kicker, lead, accent, art_name in HEADERS:
         files[f"h-{num}-{slug}-{mode}.svg"] = header(t, mode, num, kicker, lead, accent, art_name)
-    for p in PROJECTS:
-        files[f"card-{p['slug']}-{mode}.svg"] = card(t, mode, p)
     for name, svg in files.items():
         (OUT / name).write_text(svg, encoding="utf-8")
 
