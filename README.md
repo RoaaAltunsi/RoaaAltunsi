@@ -11,7 +11,7 @@
 
 <br>
 
-I'm Roaa, a software engineer who turns complex problems into calm, capable digital products. At **[Spiders AI](https://spiders.ai)** I build an agentic SaaS platform end to end, from the Next.js frontend and APIs to the database, the authorization layer and the AI agents. I also lead a 3-member remote team and own QA.
+I'm Roaa, a software engineer who turns complex problems into calm, capable digital products. I work across the whole stack: responsive frontends in React and Next.js, APIs and data models in TypeScript and PHP Laravel, cross-platform mobile apps in React Native, and agentic AI with LangGraph, tool calling and RAG. Along the way I design in Figma, test what I ship, and lead small teams through planning and delivery.
 
 <br>
 
@@ -24,13 +24,6 @@ I'm Roaa, a software engineer who turns complex problems into calm, capable digi
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
   <img alt="75% less LLM input tokens and cost · 12 third-party integrations built · 2+ years building production software · GPA 4.98 of 5, First-Class Honors · 1st place, DTEDUHACK Hackathon" src="assets/stats-light.svg" width="100%">
 </picture>
-
-| | Role | Company |
-|---|---|---|
-| `2025 — now` | Software Engineer | Spiders AI |
-| `2024 — 2025` | Software Developer | A Virtual Advantage (AVA) |
-| `2023` | Web Developer Intern | WOW Digital Information Technology |
-| `2019 — 2024` | B.Sc. Computer Science, First-Class Honors | King Abdulaziz University |
 
 <br>
 
@@ -54,28 +47,28 @@ I'm Roaa, a software engineer who turns complex problems into calm, capable digi
 <table>
   <tr>
     <td width="50%">
-      <a href="https://orrery-indol.vercel.app">
+      <a href="https://spiders.ai">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-orrery-dark.svg">
-          <img alt="Orrery: an interactive 3D solar system with real-time planet positions from NASA/JPL orbital data. Live demo." src="assets/card-orrery-light.svg" width="100%">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-spiders-ai-dark.svg">
+          <img alt="Spiders AI: an agentic SaaS platform that lets teams act through an AI assistant across 12 connected tools. Visit site." src="assets/card-spiders-ai-light.svg" width="100%">
         </picture>
       </a>
     </td>
     <td width="50%">
-      <a href="https://play.google.com/store/apps/details?id=com.saiqalbir.driver">
+      <a href="https://roaa-altunsi.vercel.app/#projects">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-saiq-alber-dark.svg">
-          <img alt="Saiq Alber: a volunteer transport app that helps kidney patients get rides to hospital appointments. On Google Play." src="assets/card-saiq-alber-light.svg" width="100%">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-spiders-hr-dark.svg">
+          <img alt="Spiders HR: an HR ERP system with dynamic role-based access control across company, branch, department, and self scopes. On portfolio." src="assets/card-spiders-hr-light.svg" width="100%">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <a href="https://github.com/RoaaAltunsi/MOPlearn">
+      <a href="https://play.google.com/store/apps/details?id=com.saiqalbir.driver">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-moplearn-dark.svg">
-          <img alt="MOPlearn: find free and discounted courses and learning partners. Built solo, from Figma design to database. View code." src="assets/card-moplearn-light.svg" width="100%">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-saiq-alber-dark.svg">
+          <img alt="Saiq Alber: a volunteer transport app that helps kidney patients get rides to hospital appointments. On Google Play." src="assets/card-saiq-alber-light.svg" width="100%">
         </picture>
       </a>
     </td>
