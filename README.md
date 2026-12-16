@@ -4,9 +4,9 @@
 </picture>
 
 <p align="center">
-  <a href="https://roaa-altunsi.vercel.app"><b>Portfolio ↗</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://linkedin.com/in/roaa-altunsi"><b>LinkedIn ↗</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:roaaaltunsi@gmail.com"><b>Email ↗</b></a>
+  <a href="https://roaa-altunsi.vercel.app"><b>Portfolio ↗&#xFE0E;</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://linkedin.com/in/roaa-altunsi"><b>LinkedIn ↗&#xFE0E;</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:roaaaltunsi@gmail.com"><b>Email ↗&#xFE0E;</b></a>
 </p>
 
 <br>
@@ -109,7 +109,7 @@ I'm Roaa, a software engineer who turns complex problems into calm, capable digi
 </picture>
 
 <p align="center">
-  <a href="https://roaa-altunsi.vercel.app"><b>Portfolio ↗</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://linkedin.com/in/roaa-altunsi"><b>LinkedIn ↗</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:roaaaltunsi@gmail.com"><b>Email ↗</b></a>
+  <a href="https://roaa-altunsi.vercel.app"><b>Portfolio ↗&#xFE0E;</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://linkedin.com/in/roaa-altunsi"><b>LinkedIn ↗&#xFE0E;</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:roaaaltunsi@gmail.com"><b>Email ↗&#xFE0E;</b></a>
 </p>
